@@ -1,0 +1,7 @@
+Terminé con los cambios del enlace "Vender".
+
+Ahora, el enlace "Vender" en la sección de "NAVEGACIÓN" funcionará de la siguiente manera:
+- Si **NO eres vendedor**: Te llevará a la página de **Suscripción** (`/suscripcion`) para que puedas elegir un plan.
+- Si **YA eres vendedor**: Te llevará directamente a la página de **Publicar un Producto** (`/vender`).
+
+Por favor, refresca tu aplicación y comprueba que el enlace "Vender" aparece y funciona correctamente según tu rol.
